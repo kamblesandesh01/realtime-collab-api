@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML + CSS + JS + TS Demo</title>
+  <style>
+    /* ===== CSS ===== */
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== HTML ===== -->
+  <h1>Combined HTML, CSS, JS, TS Example</h1>
+  <button id="btn">Click Me</button>
+
+  <!-- ===== JavaScript ===== -->
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      alert("Hello from JavaScript!");
+    });
+  </script>
+
+  <!-- ===== TypeScript (compiled to JS) ===== -->
+  <script type="module">
+    // Normally you'd write this in a .ts file and compile it.
+    // For demo purposes, imagine this is TypeScript code:
+    class Greeter {
+      constructor(private message: string) {}
+      greet() {
+        console.log(this.message);
+      }
+    }
+
+    const greeter = new Greeter("Hello from TypeScript!");
+    greeter.greet();
+  </script>
+</body>
+</html>
